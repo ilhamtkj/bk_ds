@@ -1,0 +1,9 @@
+# Runtime dependencies untuk Streamlit Cloud (dipin sesuai environment training jlab2, Python 3.14.10)
+pandas==3.0.6
+numpy==2.4.6
+scikit-learn==1.9.1
+joblib==1.6.0
+streamlit==1.68.0
+# Opsional: aktifkan baris di bawah jika CONFIG['IMBALANCE_STRATEGY'] == 'smote' di notebook
+# imbalanced-learn==0.14.2
+# Opsional (notebook visualisasi): matplotlib==3.11.2, seaborn==0.13.2

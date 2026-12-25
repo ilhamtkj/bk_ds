@@ -1,0 +1,23 @@
+# Dataset (raw data tidak di-commit ke Git)
+dataset/
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & OS files
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# output directory
+models/
+reports/
